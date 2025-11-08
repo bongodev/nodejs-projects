@@ -1,6 +1,7 @@
 const { addTask, viewTasks, deleteTask } = require("./taskRepo");
+const logger = require("./logger");
 
-console.log("Running TODO Cli app");
+logger.info("Running TODO Cli app");
 
 const command = process.argv[2];
 const value = process.argv[3];
